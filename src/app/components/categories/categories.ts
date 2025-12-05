@@ -10,10 +10,10 @@ import { Component } from '@angular/core';
 })
 export class Categories {
   categories = [
-    { name: 'Smartphones', icon: '📱' },    
-    { name: 'Laptops', icon: '💼' },        
-    { name: 'Casques', icon: '🎧' },        
-    { name: 'Montres', icon: '🕒' },       
+    { name: 'Smartphones' },    
+    { name: 'Laptops' },        
+    { name: 'Casques' },        
+    { name: 'Montres' },       
   ];
 }
 

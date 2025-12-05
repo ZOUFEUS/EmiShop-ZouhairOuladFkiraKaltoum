@@ -1,103 +1,15 @@
-<style>
-  :host {
-    --bright-blue: oklch(51.01% 0.274 263.83);
-    --electric-violet: oklch(53.18% 0.28 296.97);
-    --french-violet: oklch(47.66% 0.246 305.88);
-    --vivid-pink: oklch(69.02% 0.277 332.77);
-    --hot-red: oklch(61.42% 0.238 15.34);
-    --orange-red: oklch(63.32% 0.24 31.68);
+<app-header></app-header>
+<div class="app-container d-flex">
+  <app-categories class="me-3"></app-categories>
 
-    --gray-900: oklch(19.37% 0.006 300.98);
-    --gray-700: oklch(36.98% 0.014 302.71);
-    --gray-400: oklch(70.9% 0.015 304.04);
-
-    --red-to-pink-to-purple-vertical-gradient: linear-gradient(
-      180deg,
-      var(--orange-red) 0%,
-      var(--vivid-pink) 50%,
-      var(--electric-violet) 100%
-    );
-
-    --red-to-pink-to-purple-horizontal-gradient: linear-gradient(
-      90deg,
-      var(--orange-red) 0%,
-      var(--vivid-pink) 50%,
-      var(--electric-violet) 100%
-    );
-
-    --pill-accent: var(--bright-blue);
-
-    font-family: "Inter", sans-serif;
-    box-sizing: border-box;
-  }
-
-  h1 {
-    font-size: 3.125rem;
-    color: var(--gray-900);
-    font-weight: 500;
-    margin: 0;
-  }
-
-  p {
-    margin: 0;
-    color: var(--gray-700);
-  }
-
-  main {
-    width: 100%;
-    min-height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem;
-    position: relative;
-  }
-
-  .angular-logo {
-    max-width: 9.2rem;
-  }
-
-  .content {
-    display: flex;
-    justify-content: space-around;
-    width: 100%;
-    max-width: 700px;
-    margin-bottom: 3rem;
-  }
-
-  .divider {
-    width: 1px;
-    background: var(--red-to-pink-to-purple-vertical-gradient);
-    margin-inline: 0.5rem;
-  }
-
-  @media screen and (max-width: 650px) {
-    .content {
-      flex-direction: column;
-    }
-
-    .divider {
-      height: 1px;
-      width: 100%;
-      background: var(--red-to-pink-to-purple-horizontal-gradient);
-      margin-block: 1.5rem;
-    }
-  }
-</style>
-
-<main>
-  <div class="content">
-    <div class="left-side">
-      <!-- PLACE YOUR CONTENT HERE -->
-      <h1>Welcome Angular App</h1>
-      <p>This is your custom clean template.</p>
-    </div>
-
-    <div class="divider"></div>
-
-    <div class="right-side">
-      <!-- ADD YOUR LINKS / BUTTONS HERE -->
-      <p>Right section content</p>
-    </div>
+  <div class="main-content flex-grow-1">
+    <app-search-bar></app-search-bar>
+    <app-liste-products></app-liste-products>
   </div>
-</main>
+</div>
+
+
+<app-auth></app-auth>
+<app-panier></app-panier>
+<app-footer></app-footer>
+<router-outlet></router-outlet>

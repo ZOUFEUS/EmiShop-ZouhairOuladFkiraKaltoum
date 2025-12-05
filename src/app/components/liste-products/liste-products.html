@@ -1,0 +1,35 @@
+<div class="container mt-4">
+  <h3 class="mb-3 text-primary">Nos Produits</h3>
+
+
+
+  <div class="row g-3">
+    <div class="col-md-3" *ngFor="let p of filteredProducts">
+      <div class="card shadow-sm h-100">
+
+        <!-- Images produit -->
+        <div *ngIf="p.images && p.images.length > 0; else singleImage">
+          <ng-container *ngFor="let img of p.images">
+            <img [src]="img" class="card-img-top mb-2" alt="{{ p.title }}">
+          </ng-container>
+        </div>
+
+        <ng-template #singleImage>
+          <img [src]="p.image" class="card-img-top" alt="{{ p.title }}">
+        </ng-template>
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">{{ p.title }}</h5>
+          <p class="card-text text-muted">
+            {{ p.brand }} — {{ p.category }}
+          </p>
+          <p class="text-success fw-bold">{{ p.price }} DHS</p>
+          <button class="btn btn-primary mt-auto w-100">
+            Ajouter au panier
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

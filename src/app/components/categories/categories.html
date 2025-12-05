@@ -1,0 +1,8 @@
+<div class="categories-vertical d-flex flex-column p-3 bg-light">
+  <h3 class="mb-3">Catégories</h3>
+
+  <div *ngFor="let c of categories" class="category-card d-flex align-items-center mb-2 p-2 shadow-sm">
+    <div class="icon me-2">{{ c.icon }}</div>
+    <div class="name">{{ c.name }}</div>
+  </div>
+</div>
